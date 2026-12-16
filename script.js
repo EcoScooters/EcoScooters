@@ -46,8 +46,27 @@ botoesCores.forEach((botao) => {
 
         // COR AZUL
         if (botao.classList.contains("azul")) {
-            imagemMoto.src = "imagens/Modelo 1 azul + branco.png";
-            imagemMoto.alt = "Moto elétrica azul e branca";
+            if (nomeModelo === "PD100 Mini Cross Infantil") {
+                imagemMoto.src = "imagens/Pd100 Mini Cross infantil Azul.png";
+                imagemMoto.alt = "PD100 Mini Cross Infantil Azul";
+            } else {
+                imagemMoto.src = "imagens/Modelo 1 azul + branco.png";
+                imagemMoto.alt = "Moto elétrica azul e branca";
+            }
+        }
+
+        // COR AMARELA DA PD100
+        if (nomeModelo === "PD100 Mini Cross Infantil" &&
+            botao.classList.contains("amarelo")) {
+            imagemMoto.src = "imagens/Pd100 Mini Cross infantil Amarela.png";
+            imagemMoto.alt = "PD100 Mini Cross Infantil Amarela";
+        }
+
+        // COR VERMELHA DA PD100
+        if (nomeModelo === "PD100 Mini Cross Infantil" &&
+            botao.classList.contains("vermelho")) {
+            imagemMoto.src = "imagens/Pd100 Mini Cross infantil Vermelha.png";
+            imagemMoto.alt = "PD100 Mini Cross Infantil Vermelha";
         }
 
         // COR CARBONO
