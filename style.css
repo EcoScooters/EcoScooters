@@ -1691,3 +1691,33 @@ button.cor-moto.preto-laranja {
         font-size: 12px;
     }
 }
+/* CORES DA PD100 MINI CROSS INFANTIL */
+
+/* Botões da página do modelo */
+.cor-moto.azul {
+    background-color: #2879c7;
+    color: white;
+}
+
+.cor-moto.amarelo {
+    background-color: #f5d329;
+    color: #172635;
+}
+
+.cor-moto.vermelho {
+    background-color: #d92727;
+    color: white;
+}
+
+/* Bolinhas do cartão no catálogo */
+.bolinha-cor.azul {
+    background-color: #2879c7;
+}
+
+.bolinha-cor.amarelo {
+    background-color: #f5d329;
+}
+
+.bolinha-cor.vermelho {
+    background-color: #d92727;
+}
